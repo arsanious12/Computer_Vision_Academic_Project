@@ -1,0 +1,2 @@
+dog
+japanese_chin 0.9993172883987427
