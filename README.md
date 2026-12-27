@@ -17,7 +17,7 @@ An end-to-end academic Computer Vision project developed in Google Colab (GPU ru
 ### Supported Breeds (Cat & Dog)
 - **Cats (9 classes):** Birman, Bombay, British Shorthair, Egyptian Mau, Maine Coon, Persian, Ragdoll, Russian Blue, Sphynx
 - **Dogs (21 classes):** American Bulldog, American Pit Bull Terrier, Basset Hound, Beagle, Chihuahua, English Cocker Spaniel, Great Pyrenees, Havanese, Japanese Chin, Keeshond, Leonberger, Miniature Pinscher, Newfoundland, Pomeranian, Pug, Saint Bernard, Samoyed, Scottish Terrier, Shiba Inu, Staffordshire Bull Terrier, Yorkshire Terrier
-- **Birds:** Bird species list used for few-shot training (`bird_classes.json`).
+- **Birds (195 species):** Full list available in `models/bird_classes.json` (inside the v1.0 release).
 
 ### Sample Prediction (`results.txt`)
 ```text
